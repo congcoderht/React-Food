@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans",
+    "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Color scheme */
+  --primary-color: #ff6b35;
+  --primary-dark: #ff5520;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --bg-light: #fafafa;
+  --border-color: #ddd;
+  --error-color: #ff4444;
+  --success-color: #4caf50;
+}
+
+body {
+  color: var(--text-primary);
+  background-color: white;
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

@@ -1,0 +1,68 @@
+export const CATEGORIES = ["Cơm", "Phở", "Bánh Mì", "Nước"]
+
+export const MENU_ITEMS = [
+  {
+    id: 1,
+    name: "Cơm Tấm Sài Gòn",
+    category: "Cơm",
+    price: 35000,
+    description: "Cơm tấm nức nàn với thịt nướng, trứng ốp la, và nước mắm chua ngọt",
+    image: "/com-tam-sai-gon.jpg",
+  },
+  {
+    id: 2,
+    name: "Cơm Gà Hải Nam",
+    category: "Cơm",
+    price: 40000,
+    description: "Cơm gà Hải Nam nổi tiếng với nước dùng đặc biệt và gà luộc tươi ngon",
+    image: "/com-ga-hai-nam.jpg",
+  },
+  {
+    id: 3,
+    name: "Phở Bò Đặc Biệt",
+    category: "Phở",
+    price: 45000,
+    description: "Phở bò với nước dùng nấu lâu từ xương bò, thịt nạm và gân",
+    image: "/pho-bo-dac-biet.jpg",
+  },
+  {
+    id: 4,
+    name: "Phở Gà",
+    category: "Phở",
+    price: 35000,
+    description: "Phở gà ngon với nước dùng thanh từ xương gà, nhân đôi",
+    image: "/pho-ga.jpg",
+  },
+  {
+    id: 5,
+    name: "Bánh Mì Thịt Nạc",
+    category: "Bánh Mì",
+    price: 25000,
+    description: "Bánh mì mỏng giòn với thịt nạc xay, pâté, và rau tươi",
+    image: "/banhmi.png",
+  },
+  {
+    id: 6,
+    name: "Bánh Mì Chả Cá",
+    category: "Bánh Mì",
+    price: 28000,
+    description: "Bánh mì với chả cá, pâté, trứng cút, và các loại rau ăn kèm",
+    image: "/banh-mi-cha-ca.jpg",
+  },
+  {
+    id: 7,
+    name: "Nước Mía Tươi",
+    category: "Nước",
+    price: 15000,
+    description: "Nước mía tươi vắt tay ngay, mát lạnh, ngọt ngào tự nhiên",
+    image: "/nuoc-mia-tuoi.jpg",
+  },
+  {
+    id: 8,
+    name: "Trà Sữa Trân Châu",
+    category: "Nước",
+    price: 20000,
+    description: "Trà sữa đặc biệt với trân châu dẻo, hương vị đậm đà, mát lạnh",
+    image: "/tra-sua-tran-chau.jpg",
+  },
+]
